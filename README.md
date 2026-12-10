@@ -1,0 +1,2 @@
+# mukamana
+stock management
